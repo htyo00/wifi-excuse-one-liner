@@ -1,9 +1,9 @@
-#!/usr/bin/env python3
-"""Writes the one-line Wi-Fi router excuse entry to /output/entry.txt.
+"""Entrypoint for the funniest one-line Wi-Fi excuse.
 
-The router confesses it dropped the call on purpose: it is only ever
-looked at when it stops working, and its lights missed the attention.
-103 characters, one line, UTF-8, no link.
+The router speaks for itself, deadpan: it dropped the call on purpose
+because it only gets looked at when it stops working, and its lights
+missed the attention. One line, punchline last, no second joke.
+Writes the entry to /output/entry.txt (UTF-8, 103 characters).
 """
 
 import os
@@ -13,12 +13,6 @@ ENTRY = (
     "I stop working, and my lights missed you."
 )
 
-
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(ENTRY)
-
-
-if __name__ == "__main__":
-    main()
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(ENTRY)
