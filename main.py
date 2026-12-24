@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Writes the one-line Wi-Fi router excuse entry to /output/entry.txt."""
+"""Writes the one-line Wi-Fi router excuse entry to /output/entry.txt.
+
+The router confesses it dropped the call on purpose: it is only ever
+looked at when it stops working, and its lights missed the attention.
+103 characters, one line, UTF-8, no link.
+"""
 
 import os
 
